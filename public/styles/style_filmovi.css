@@ -1,0 +1,46 @@
+#filteri {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.zanrovi-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+#kosarica {
+    position: fixed;
+    right: 20px;
+    top: 100px;
+    width: 250px;
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#kosarica ul {
+    list-style: none;
+    padding: 0;
+}
+
+#kosarica li {
+    margin-bottom: 10px;
+}
+
+.ukloni-btn {
+    margin-left: 10px;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 80px;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}

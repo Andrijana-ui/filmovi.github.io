@@ -5,6 +5,7 @@ body {
     background-color: #f4f4f4;
     text-align: center;
 }
+
 #nav-check { display: none; } 
 
 header {
@@ -34,7 +35,6 @@ header:hover .dynamic-nav {
     opacity: 1;
     padding: 15px 0;
 }
-
 
 nav ul {
     display: flex;
@@ -103,7 +103,6 @@ aside {
     transform: scale(1.05) rotate(2deg);   
 }
 
-
 details[open] p {
     animation: pojavljivanje 0.6s ease-out;
 }
@@ -118,7 +117,6 @@ details[open] p {
         transform: translateY(0); 
     }
 }
-
 
 .data-container, .analysis-flex {
     display: flex;
@@ -167,9 +165,11 @@ article::after {
     display: table;
     clear: both;
 }
+
 .deadbang-opis { 
     display: none; 
 }
+
 .warning-opis { 
     display: block; 
 }
@@ -183,10 +183,10 @@ summary {
     list-style: none; 
     margin-top: 10px;
 }
+
 summary:hover {
     background-color: #2980b9;
 }
-
 
 @media (max-width: 768px) {
     .content {
@@ -223,7 +223,6 @@ summary:hover {
         max-width: 250px;
     }
 
-    
     .nav-trigger {
         display: inline-block !important; 
         background: #444;

@@ -1,4 +1,3 @@
-//LV3
 const fs = require('fs');
 const csv = require('csv-parser');
 
@@ -39,7 +38,6 @@ app.get('/slike', (req, res) => {
 });
 
 
-//LV3
 app.get('/filmovi', (req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'filmovi.html'));
 });

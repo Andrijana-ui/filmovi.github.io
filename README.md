@@ -58,3 +58,9 @@ ili koristiti Github: https://www.youtube.com/watch?v=OltY8JIaP-4
 #### ARIA 
 - https://www.w3schools.com/accessibility/index.php
 
+
+
+
+LV4 - http://localhost/web_programiranje/filmovi.php
+    - http://localhost/phpmyadmin
+    -http://localhost/web_programiranje/
